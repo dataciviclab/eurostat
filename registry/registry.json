@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "eurostat",
   "source_repo": "dataciviclab/eurostat",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-01",
   "gcs": {
     "clean": "year",
     "prefix": "eurostat/"
@@ -368,6 +368,137 @@
       ],
       "last_run": {
         "at": "2026-11-25T08:41:59.300257+00:00",
+        "year": 2026,
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "slug": "eurostat_confronto",
+      "name": "Eurostat Confronto",
+      "description": "Superficie di confronto Eurostat sul grain regionale: un indicatore per riga, tutti i livelli NUTS della fonte, benchmark gia' calcolato dalla fonte come colonne esplicite. Pilota sui 10 dataset con lo schema core identico (17 colonne). Contratto in docs/CONFRONTO_CONTRACT.md.\n",
+      "source_id": "dataciviclab_composite",
+      "tags": [
+        "eurostat",
+        "confronto",
+        "regioni",
+        "compose",
+        "benchmark"
+      ],
+      "category": "benchmark",
+      "period": {
+        "start": 1980,
+        "end": 2025
+      },
+      "columns": [
+        {
+          "name": "anno",
+          "type": "BIGINT",
+          "role": "dimension",
+          "semantic_type": "year"
+        },
+        {
+          "name": "geo",
+          "type": "VARCHAR",
+          "role": "dimension",
+          "semantic_type": "nuts_code"
+        },
+        {
+          "name": "livello",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "ref_area_paese",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "territorio",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "indicatore",
+          "type": "VARCHAR",
+          "role": "dimension",
+          "semantic_type": "indicatore_code"
+        },
+        {
+          "name": "indicatore_label",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "dettaglio",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "dettaglio_label",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "unita",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "unita_label",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "valore",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "obs_status",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "aggregato",
+          "type": "BOOLEAN",
+          "role": "dimension"
+        },
+        {
+          "name": "media_ue",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "media_paese",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "percentile_ue",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "rank_nazionale",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "distanza_media_ue_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "fonte_dataset",
+          "type": "VARCHAR",
+          "role": "dimension"
+        }
+      ],
+      "mart_refs": [
+        "eurostat_confronto__mart_confronto_geo"
+      ],
+      "last_run": {
+        "at": "2026-12-01T12:07:09.954245+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6385,6 +6516,20 @@
       "year": 2026,
       "primary_key": [
         "geo"
+      ]
+    },
+    {
+      "slug": "eurostat_confronto__mart_confronto_geo",
+      "dataset": "eurostat_confronto",
+      "table": "mart_confronto_geo",
+      "layout": "year",
+      "year": 2026,
+      "primary_key": [
+        "anno",
+        "geo",
+        "indicatore",
+        "dettaglio",
+        "unita"
       ]
     },
     {
