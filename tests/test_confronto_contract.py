@@ -17,9 +17,13 @@ import pathlib
 
 import duckdb
 import pytest
+import yaml
+
+pytestmark = pytest.mark.contract
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MART = ROOT / "out" / "data" / "mart" / "eurostat_confronto"
+COMPOSE_YML = ROOT / "compose" / "eurostat-confronto" / "dataset.yml"
 
 INDICATORI = {
     "pil_regionale",
@@ -34,6 +38,37 @@ INDICATORI = {
     "incidenti_stradali",
 }
 LIVELLI = {"country", "NUTS1", "NUTS2", "NUTS3"}
+
+# Stessa lista usata da `mart_geo_benchmark` per calcolare la media UE.
+EU27 = [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "EL",
+    "HU",
+    "IE",
+    "IT",
+    "LV",
+    "LT",
+    "LU",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+]
 
 
 def _mart() -> str:
@@ -80,6 +115,29 @@ class TestSemanticaBenchmark:
         )[0]
         assert n >= 2, f"media UE unica tra livelli (n={n}): contratto da rivedere"
 
+    def test_media_ue_e_la_media_non_ponderata_ue27(self):
+        """La regola 2 del contratto: media semplice delle righe UE27, per livello.
+
+        Non basta che `media_ue` sia costante: se un dataset calcolasse una
+        media ponderata, il test sulla costanza resterebbe verde.
+        """
+        lista = ", ".join(f"'{c}'" for c in EU27)
+        rows = _query(
+            f"""
+            SELECT livello,
+                   any_value(media_ue) AS colonna,
+                   avg(valore) FILTER (WHERE ref_area_paese IN ({lista})) AS ricalcolata
+            FROM read_parquet('{{mart}}')
+            WHERE indicatore = 'pil_regionale' AND unita = 'EUR_HAB' AND anno = 2022
+            GROUP BY livello
+            """
+        )
+        assert rows, "nessun dato PIL 2022 per il confronto"
+        for livello, colonna, ricalcolata in rows:
+            assert abs(colonna - ricalcolata) <= 0.2, (
+                f"{livello}: media_ue {colonna} != media UE27 non ponderata {ricalcolata}"
+            )
+
     def test_benchmark_solo_unita_di_normalizzazione(self):
         """Per dataset/anno c'è al massimo un'unità con il benchmark valorizzato."""
         bad = _query(
@@ -100,6 +158,21 @@ class TestSemanticaBenchmark:
             """
         )[0][0]
         assert bad == 0, f"{bad} righe con aggregato incoerente"
+
+
+class TestConfig:
+    def test_support_seguono_gli_anni_del_dataset(self):
+        """Al bump dell'anno, i 10 support non devono restare all'anno vecchio."""
+        cfg = yaml.safe_load(COMPOSE_YML.read_text())
+        anni = cfg["dataset"]["years"]
+        supports = cfg["support"]
+        assert len(supports) == 10
+        for s in supports:
+            assert s["type"] == "external", s["name"]
+            assert s["repo"] == "eurostat", s["name"]
+            assert s["layer"] == "mart", s["name"]
+            assert s["table"] == "mart_geo_benchmark", s["name"]
+            assert s["years"] == anni, f"{s['name']}: anni {s['years']} != {anni}"
 
 
 class TestContenuto:

@@ -21,7 +21,12 @@ jobs:
       - uses: dataciviclab/.github/actions/python-setup@main
         with:
           python-version: ${{ matrix.python-version }}
-          extra-packages: -e ".[dev]"
+          extra-packages: -e ".[dev,pipeline]"
+
+      # Il compose legge i mart pubblicati (GCS pubblico): cosi' i test di
+      # contratto girano davvero, invece di essere saltati per dati assenti.
+      - name: Compose (input pubblicati)
+        run: toolkit run -c compose/eurostat-confronto/dataset.yml
 
       - uses: dataciviclab/.github/actions/python-ci@main
         with:

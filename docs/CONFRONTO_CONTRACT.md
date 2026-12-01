@@ -10,14 +10,15 @@ i dataset che condividono lo **schema core** di `mart_geo_benchmark` in una
 tabella sola, con una chiave dichiarata.
 
 **Pilota**: i 10 dataset con schema core identico (17 colonne, nessuna
-dimensione extra). Le altre 23 varianti hanno 1-6 dimensioni aggiuntive
-(`age`, `sex`, `nace_r2`, `iccs`, …) e useranno `dettaglio`.
+dimensione extra). I **25 dataset restanti** hanno 1-6 dimensioni aggiuntive
+(`age`, `sex`, `nace_r2`, `iccs`, …) — 22 schemi distinti — e useranno
+`dettaglio`.
 
 ## Schema canonico — `mart_confronto_geo`
 
 | Colonna | Tipo | Regola |
 |---|---|---|
-| `anno` | INTEGER | anno di osservazione |
+| `anno` | BIGINT | anno di osservazione |
 | `geo` | VARCHAR | codice geografico della fonte (`IT`, `ITC4`, `ITC41`) |
 | `livello` | VARCHAR | `country` / `NUTS1` / `NUTS2` / `NUTS3` |
 | `ref_area_paese` | VARCHAR | paese ISO2 derivato dalla fonte; NULL sugli aggregati |
@@ -52,10 +53,12 @@ Chiave: `(anno, geo, indicatore, dettaglio, unita)`.
    livello paese, 35.686 a NUTS1, 34.177 a NUTS2, 34.045 a NUTS3. **Non si
    confrontano distanze tra livelli diversi.**
 3. **Il benchmark esiste solo sull'unità di normalizzazione.** In ogni dataset
-   una sola unità ha le colonne benchmark valorizzate (`EUR_HAB` per il PIL,
-   `P_HTHAB` per posti letto e criminalità, `PC` per la povertà, `INX` per la
-   disuguaglianza). Sul PIL sono 41.324 righe su 296.147. Fuori da quell'unità
-   le colonne sono NULL: non è un dato mancante, è un non applicabile.
+   una sola unità ha le colonne benchmark valorizzate: `EUR_HAB` per il PIL,
+   `P_HTHAB` per medici e posti letto, `P_MHAB` per gli incidenti, `PC` per la
+   povertà, `PC_EMP` per l'occupazione culturale, `PER_KM2` per la densità,
+   `INX` per la disuguaglianza. Sul PIL sono 41.324 righe su 296.147. Fuori da
+   quell'unità le colonne sono NULL: non è un dato mancante, è un non
+   applicabile.
 4. **Nessuna conversione di unità.** La scala è nel codice (`MIO_EUR` =
    milioni, `EUR_HAB` = euro per abitante). Convertire è compito del consumer.
 5. **`aggregato` = nessun paese.** `true` quando `ref_area_paese` è NULL: le
@@ -77,17 +80,17 @@ Chiave: `(anno, geo, indicatore, dettaglio, unita)`.
 | `indicatore` | Dataset | Unità benchmark |
 |---|---|---|
 | `pil_regionale` | `eurostat-gdp-nuts3` | `EUR_HAB` |
-| `occupazione_culturale` | `eurostat-cultural-employment-nuts2` | — |
-| `poverta_energetica` | `eurostat-energy-poverty-nuts2` | — |
+| `occupazione_culturale` | `eurostat-cultural-employment-nuts2` | `PC_EMP` |
+| `poverta_energetica` | `eurostat-energy-poverty-nuts2` | `PC` |
 | `posti_letto_ospedalieri` | `eurostat-hospital-beds-nuts2` | `P_HTHAB` |
 | `disuguaglianza_reddito` | `eurostat-income-inequality-nuts2` | `INX` |
-| `posti_letto_lungodegenza` | `eurostat-ltc-beds` | — |
+| `posti_letto_lungodegenza` | `eurostat-ltc-beds` | `P_HTHAB` |
 | `medici` | `eurostat-physicians-nuts2` | `P_HTHAB` |
-| `densita_popolazione` | `eurostat-pop-density-nuts3` | — |
+| `densita_popolazione` | `eurostat-pop-density-nuts3` | `PER_KM2` |
 | `rischio_poverta` | `eurostat-poverty-risk-nuts2` | `PC` |
-| `incidenti_stradali` | `eurostat-tran-sf-roadnu` | `P_HTHAB` |
+| `incidenti_stradali` | `eurostat-tran-sf-roadnu` | `P_MHAB` |
 
-## Estendere alle 23 varianti
+## Estendere ai 25 dataset restanti
 
 1. Aggiungere il ramo al `UNION ALL` con `dettaglio` = dimensione extra.
 2. Per più dimensioni insieme, **chiave composta** (`age|sex`,
