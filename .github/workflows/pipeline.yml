@@ -14,6 +14,14 @@ on:
   schedule:
     - cron: "0 6 1 * *"
   workflow_dispatch:
+    inputs:
+      datasets:
+        description: >-
+          Uno o più slug separati da virgola (o path del dataset.yml).
+          Es. "eurostat-gdp-nuts3" o "eurostat-gdp-nuts3,eurostat-medici".
+          Per il compose: "eurostat-confronto". Vuoto = tutti. Vedi ADR-002.
+        required: false
+        default: ""
 
 concurrency:
   group: eurostat-pipeline-${{ github.event.pull_request.number || github.ref || 'schedule' }}
@@ -25,7 +33,12 @@ jobs:
     uses: dataciviclab/.github/.github/workflows/pipeline-reusable.yml@main
     with:
       repo-slug: "eurostat"
-      run-command: "toolkit run --batch batch.txt"
+      # Dispatch: se `datasets` è valorizzato esegue solo quegli slug (stop al
+      # primo errore), altrimenti il batch completo. Convenzione ADR-002 come
+      # dataset-incubator: `pipeline-reusable` non espone l'input `datasets`.
+      run-command: >-
+        ${{ inputs.datasets == '' && 'toolkit run --batch batch.txt'
+            || format('for d in $(echo "{0}" | tr "," " "); do echo "→ $d"; toolkit run --config "$d" || exit 1; done', inputs.datasets) }}
       # include compose: su schedule/dispatch il batch elenca anche il compose
       detect-paths: "datasets compose"
       pre-run-command: "python scripts/update_codelists.py"
