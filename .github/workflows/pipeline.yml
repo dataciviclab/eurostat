@@ -29,4 +29,8 @@ jobs:
       # include compose: su schedule/dispatch il batch elenca anche il compose
       detect-paths: "datasets compose"
       pre-run-command: "python scripts/update_codelists.py"
+      # per-dataset: un run di solo compose non ha il layer clean, e il sync
+      # flat fallisce su `out/data/clean/` mancante. Per-dataset salta le
+      # directory assenti e scrive lo stesso layout GCS (slug/anno/).
+      sync-pattern: "per-dataset"
     secrets: inherit
