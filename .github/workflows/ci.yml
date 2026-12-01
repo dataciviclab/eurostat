@@ -43,13 +43,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          paths: "datasets"
+          paths: "datasets compose"
 
   validate-config:
     needs: detect
     if: always() && (github.event_name != 'pull_request' || needs.detect.outputs.found == 'true')
     uses: dataciviclab/.github/.github/workflows/dataset-config-check-reusable.yml@main
     with:
-      globs: "datasets"  # fallback su push: scan completo
+      globs: "datasets compose"  # fallback su push: scan completo
       configs: ${{ needs.detect.outputs.dirs }}
       years: "from-config"

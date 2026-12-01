@@ -9,6 +9,7 @@ TOOLKIT = toolkit
 # Ogni dir è un "dataset" a sé: il comando toolkit riceve il --config.
 
 DATASETS := $(shell find datasets -name dataset.yml 2>/dev/null | sort)
+COMPOSES := $(shell find compose -name dataset.yml 2>/dev/null | sort)
 
 # --- Codelists (pre-requisito: i clean.sql fanno join con codelists/geo.csv) --
 
@@ -26,12 +27,21 @@ run:
 run-all: codelists
 	@find datasets -name dataset.yml | sort > batch.txt; \
 	$(TOOLKIT) run --batch batch.txt
+	@$(MAKE) --no-print-directory run-compose
+
+# Compose: legge i mart pubblicati (support external), non i clean locali.
+.PHONY: run-compose
+run-compose:
+	@for f in $(COMPOSES); do \
+		echo "→ $$f"; \
+		$(TOOLKIT) run --config "$$f" || exit 1; \
+	done
 
 # --- Validazione config ------------------------------------------------------
 
 .PHONY: check
 check:
-	@for f in $(DATASETS); do \
+	@for f in $(DATASETS) $(COMPOSES); do \
 		echo "→ $$f"; \
 		$(TOOLKIT) run preflight --config "$$f" > /dev/null 2>&1 || exit 1; \
 	done

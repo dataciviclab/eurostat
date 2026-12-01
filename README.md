@@ -35,6 +35,29 @@ SQL-queryable.
 
 Full list: [docs/dataset-registry.md](docs/dataset-registry.md)
 
+## Superficie di confronto (`eurostat_confronto`)
+
+I 10 dataset con lo stesso schema core di `mart_geo_benchmark` sono uniti in
+un'unica tabella a **grain regionale**, `compose/eurostat-confronto/`:
+
+```
+anno, geo, livello, ref_area_paese, territorio, indicatore, dettaglio,
+unita, valore, obs_status, aggregato, media_ue, percentile_ue, ...
+```
+
+Contiene `country`, `NUTS1`, `NUTS2` e `NUTS3` insieme: il livello è un dato
+(`livello`), e il benchmark (`media_ue`, `percentile_ue`, `rank_nazionale`) è
+calcolato **dentro un livello**, non tra livelli. Contratto e limiti noti
+(NUTS che cambia, ultimo anno parziale, unità di normalizzazione):
+[`docs/CONFRONTO_CONTRACT.md`](docs/CONFRONTO_CONTRACT.md).
+
+```sql
+SELECT anno, geo, livello, valore
+FROM read_parquet('out/data/mart/eurostat_confronto/2026/mart_confronto_geo.parquet')
+WHERE indicatore = 'pil_regionale' AND unita = 'EUR_HAB' AND livello = 'NUTS2'
+  AND anno = 2022 AND ref_area_paese = 'IT';
+```
+
 > **Note**: all 42 datasets use the declarative SDMX pipeline (`type: sdmx`,
 > agency ESTAT). The two historical script-based connectors
 > (`eurostat-bd-hgnace2-r3-nuts3`, `eurostat-pop-nuts3`) were migrated to SDMX
