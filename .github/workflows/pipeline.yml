@@ -5,6 +5,12 @@ on:
     types: [closed]
     paths:
       - "datasets/**"
+      # compose e script producono mart: senza questi path una PR che tocca
+      # solo il compose non farebbe girare la pipeline.
+      - "compose/**"
+      - "scripts/**"
+      - "Makefile"
+      - "pyproject.toml"
   schedule:
     - cron: "0 6 1 * *"
   workflow_dispatch:
