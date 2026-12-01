@@ -30,6 +30,52 @@ jobs:
           test_dir: "tests"
           pytest_args: "-v --tb=short"
 
+  # Il compose legge i mart pubblicati: per non farlo girare su ogni PR,
+  # calcola se i file rilevanti sono cambiati (compose, i 10 input, test, deps).
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      relevant: ${{ steps.filter.outputs.relevant }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: filter
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" != "pull_request" ]; then
+            echo "relevant=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git fetch --no-tags origin "${{ github.base_ref }}" || true
+          files=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")
+          pattern='^(compose/|tests/test_confronto_contract\.py|pyproject\.toml|\.github/workflows/ci\.yml|datasets/eurostat-(gdp-nuts3|cultural-employment-nuts2|energy-poverty-nuts2|hospital-beds-nuts2|income-inequality-nuts2|ltc-beds|physicians-nuts2|pop-density-nuts3|poverty-risk-nuts2|tran-sf-roadnu)/)'
+          if printf '%s\n' "$files" | grep -qE "$pattern"; then
+            echo "relevant=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "relevant=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  compose-contract:
+    needs: changes
+    if: needs.changes.outputs.relevant == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: dataciviclab/.github/actions/python-setup@main
+        with:
+          python-version: "3.12"
+          extra-packages: -e ".[dev,pipeline]"
+
+      # Costruisce il compose dai mart pubblicati (GCS pubblico) e esegue i
+      # test di contratto: schema degli input, chiave, media UE per livello.
+      - name: Compose (input pubblicati)
+        run: toolkit run -c compose/eurostat-confronto/dataset.yml
+
+      - name: Test di contratto del compose
+        run: python -m pytest tests/test_confronto_contract.py -q
+
   detect:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
@@ -43,13 +89,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          paths: "datasets"
+          paths: "datasets compose"
 
   validate-config:
     needs: detect
     if: always() && (github.event_name != 'pull_request' || needs.detect.outputs.found == 'true')
     uses: dataciviclab/.github/.github/workflows/dataset-config-check-reusable.yml@main
     with:
-      globs: "datasets"  # fallback su push: scan completo
+      globs: "datasets compose"  # fallback su push: scan completo
       configs: ${{ needs.detect.outputs.dirs }}
       years: "from-config"

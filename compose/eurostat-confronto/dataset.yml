@@ -1,0 +1,131 @@
+root: "../../out"
+schema_version: 1
+
+dataset:
+  name: "eurostat_confronto"
+  source_id: "dataciviclab_composite"
+  tags: [eurostat, confronto, regioni, compose, benchmark]
+  category: benchmark
+  description: >
+    Superficie di confronto Eurostat sul grain regionale: un indicatore per
+    riga, tutti i livelli NUTS della fonte, benchmark gia' calcolato dalla fonte
+    come colonne esplicite. Pilota sui 10 dataset con lo schema core identico
+    (17 colonne). Contratto in docs/CONFRONTO_CONTRACT.md.
+  years: [2026]
+  time_coverage:
+    start_year: 1980
+    end_year: 2025
+
+# Compose mart-only che legge i mart PUBBLICATI (`support type: external`),
+# non i clean locali. Motivo: eurostat ha 51 dataset e la pipeline e' selettiva;
+# un compose che dipendesse dai clean locali obbligherebbe a un run completo
+# prima di ogni build. Con `external` il compose e' eseguibile da solo.
+#
+# Trade-off dichiarato: legge l'ultima istantanea pubblicata. Su run completi
+# il compose puo' essere in ritardo di un ciclo; si riallinea al run successivo.
+
+support:
+  - name: gdp
+    type: external
+    repo: eurostat
+    slug: eurostat_gdp_nuts3
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: cultura
+    type: external
+    repo: eurostat
+    slug: eurostat_cultural_employment_nuts2
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: energia
+    type: external
+    repo: eurostat
+    slug: eurostat_energy_poverty_nuts2
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: ospedali
+    type: external
+    repo: eurostat
+    slug: eurostat_hospital_beds_nuts2
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: disuguaglianza
+    type: external
+    repo: eurostat
+    slug: eurostat_income_inequality_nuts2
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: lungodegenza
+    type: external
+    repo: eurostat
+    slug: eurostat_ltc_beds
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: medici
+    type: external
+    repo: eurostat
+    slug: eurostat_physicians_nuts2
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: densita
+    type: external
+    repo: eurostat
+    slug: eurostat_pop_density_nuts3
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: poverta
+    type: external
+    repo: eurostat
+    slug: eurostat_poverty_risk_nuts2
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+  - name: incidenti
+    type: external
+    repo: eurostat
+    slug: eurostat_tran_sf_roadnu
+    layer: mart
+    table: mart_geo_benchmark
+    years: [2026]
+
+mart:
+  tables:
+    - name: "mart_confronto_geo"
+      sql: "sql/mart_confronto_geo.sql"
+  required_tables:
+    - "mart_confronto_geo"
+  validate:
+    table_rules:
+      mart_confronto_geo:
+        required_columns:
+          - anno
+          - geo
+          - livello
+          - ref_area_paese
+          - territorio
+          - indicatore
+          - indicatore_label
+          - dettaglio
+          - dettaglio_label
+          - unita
+          - unita_label
+          - valore
+          - obs_status
+          - aggregato
+          - media_ue
+          - media_paese
+          - percentile_ue
+          - rank_nazionale
+          - distanza_media_ue_pct
+          - fonte_dataset
+        primary_key: [anno, geo, indicatore, dettaglio, unita]
+        not_null: [anno, geo, livello, indicatore, unita, valore]
+        min_rows: 1000
