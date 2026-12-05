@@ -33,12 +33,11 @@ jobs:
     uses: dataciviclab/.github/.github/workflows/pipeline-reusable.yml@main
     with:
       repo-slug: "eurostat"
-      # Dispatch: se `datasets` è valorizzato esegue solo quegli slug (stop al
-      # primo errore), altrimenti il batch completo. Convenzione ADR-002 come
-      # dataset-incubator: `pipeline-reusable` non espone l'input `datasets`.
-      run-command: >-
-        ${{ inputs.datasets == '' && 'toolkit run --batch batch.txt'
-            || format('for d in $(echo "{0}" | tr "," " "); do echo "→ $d"; toolkit run --config "$d" || exit 1; done', inputs.datasets) }}
+      # Dispatch selettivo: `datasets` è gestito dal reusable (ADR-002), che
+      # costruisce batch.txt con la selezione. run-command consuma batch.txt:
+      # su schedule/dispatch senza selezione il batch è completo.
+      run-command: "toolkit run --batch batch.txt"
+      datasets: ${{ inputs.datasets }}
       # include compose: su schedule/dispatch il batch elenca anche il compose
       detect-paths: "datasets compose"
       pre-run-command: "python scripts/update_codelists.py"
