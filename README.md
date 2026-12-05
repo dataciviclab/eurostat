@@ -74,22 +74,23 @@ WHERE indicatore = 'pil_regionale' AND unita = 'EUR_HAB' AND livello = 'NUTS2'
 
 ## Three ways to access
 
-### 1. Via MCP (toolkit)
+### 1. Via MCP del Lab (`dataciviclab`)
 
-All datasets are accessible via the DataCivicLab **toolkit MCP server** — the
-single MCP entry point for every Lab dataset. Connect it to your AI client:
+All published datasets are queried with the `dataciviclab` MCP server
+([dcl-mcp](https://github.com/dataciviclab/dcl-mcp)):
 
-```sql
--- GDP per capita of Italian provinces (2024)
+```python
+find("GDP NUTS3")
+explore("eurostat_gdp_nuts3")
+gcs_query("eurostat_gdp_nuts3", """
 SELECT geo_label_en, ROUND(value) AS gdp_pc
-FROM eurostat_gdp_nuts3
+FROM _data
 WHERE geo LIKE 'IT%' AND unit='EUR_HAB' AND year=2024
-ORDER BY value DESC;
+ORDER BY value DESC
+""")
 ```
 
-**Available tools**: `toolkit_find`, `toolkit_dataset_overview`,
-`toolkit_layer` (SQL query; mart tables via `table=mart_sintesi|mart_trend|
-mart_geo_benchmark`), `toolkit_registry_show` (codelists).
+`_data` is the clean parquet; add `layer="mart"` for mart tables.
 
 ### 2. Via DuckDB directly
 
