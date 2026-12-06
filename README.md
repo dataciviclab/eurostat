@@ -131,6 +131,13 @@ Public GCS buckets:
 - [Dataset registry](docs/dataset-registry.md) — published + planned
 - [License: MIT](LICENSE)
 
+### Pipeline e trigger
+
+Il workflow parte solo su `datasets/**` e `compose/**`. Modifiche a `scripts/**`
+(es. `update_codelists.py`), `Makefile` o `pyproject.toml` **non** rieseguono la
+pipeline: se cambiano i dati (codelist), lancia un dispatch manuale (`datasets`
+vuoto = tutti) o aspetta lo schedule mensile. La CI copre lint/test del codice.
+
 ## Data licence
 
 Code is MIT. The underlying data is Eurostat's: reuse is allowed, including
