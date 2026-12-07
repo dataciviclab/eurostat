@@ -1,6 +1,6 @@
 {
   "source_id": "eurostat",
-  "generated_at": "2026-11-30T15:52:43+00:00",
+  "generated_at": "2026-12-07T15:51:59+00:00",
   "report_version": 1,
   "timing": {},
   "identity": {
@@ -11,37 +11,55 @@
     "observation_mode": "catalog-watch",
     "verdict": "go",
     "note": "Catalogo SDMX Eurostat (dataflow ESTAT). Toolkit scarica i data con format=TSV.",
-    "last_probed": "2026-11-30"
+    "last_probed": "2026-12-07"
   },
   "health": {
     "radar_status": "GREEN",
     "http_code": "200",
     "note": null,
     "ssl_fallback": false,
-    "streak": 13
+    "streak": 14
   },
   "inventory": {
-    "total_items": 8167,
-    "active_items": 8167,
+    "total_items": 8168,
+    "active_items": 8168,
     "stale_items": 0,
-    "method": null,
-    "captured_at": "2026-11-30T15:52:15+00:00",
+    "method": "dataflow_count",
+    "captured_at": "2026-12-07T15:51:38+00:00",
+    "checked_at": "2026-12-07T15:51:38+00:00",
+    "freshness_basis": "run_time",
     "baseline_value": null,
     "baseline_date": null,
-    "freshness_hours": 0.0,
     "delta": null,
-    "delta_pct": 0.0,
+    "delta_reason": "no_baseline",
+    "delta_pct": null,
     "formats": {
-      "SDMX": 8167
+      "SDMX": 8168
     }
   },
   "source_check": {
-    "last_run": "2026-11-30T15:52:43Z",
-    "total_scored": 6631,
-    "reachable": 6631,
+    "last_run": "2026-12-07T15:51:59Z",
+    "groups_total": 6632,
+    "groups_checked": 6632,
+    "groups_probed": 6632,
+    "groups_reachable": 6632,
+    "groups_unreachable": 0,
+    "groups_not_checked": 0,
+    "groups_blocked": 0,
+    "groups_skipped": 0,
+    "groups_validatable": 6632,
+    "coverage_probed_pct": 100.0,
+    "coverage_validatable_pct": 100.0,
+    "coverage_status": "full",
+    "coverage_anomaly": null,
+    "coverage_pct": 100.0,
+    "total_scored": 6632,
+    "reachable": 6632,
     "csv_count": 0,
     "with_csv_schema": 0,
-    "avg_readiness": 5.0,
+    "avg_readiness": null,
+    "readiness_applicable": false,
+    "readiness_basis": null,
     "top_items": [
       {
         "name": "eurostat/3-month-interest-rate",
@@ -83,17 +101,26 @@
     "blocked_items": 0,
     "validation_skipped": 0,
     "catalog_only": false,
-    "probeable_items": 6631,
+    "probeable_items": 6632,
     "reachability_pct": 100.0,
-    "coverage_pct": 100.0,
     "formato_aperto": {
       "score": 5.0,
       "perc_aperto": 0.0,
       "perc_reachable": 100.0,
-      "total": 6631,
+      "total": 6632,
       "fonte": "source_check"
     }
   },
+  "operational_verdict": {
+    "label": "STABLE",
+    "score": "stable",
+    "triggers": [
+      "freshness_unknown"
+    ],
+    "next_action": null
+  },
+  "repo": "eurostat",
+  "catalog_schema_version": 1,
   "datasets_in_use": [
     {
       "slug": "eurostat_area_nuts3",
@@ -657,23 +684,6 @@
       ]
     }
   ],
-  "signals": [
-    {
-      "type": "validated_metrics",
-      "result": "stabile",
-      "detail": "Metriche da validated.parquet."
-    }
-  ],
-  "operational_verdict": {
-    "label": "STABLE",
-    "score": "stable",
-    "triggers": [
-      "all_green"
-    ],
-    "next_action": null
-  },
-  "repo": "eurostat",
-  "catalog_schema_version": 1,
   "referenced_items": {
     "checked": 51,
     "matched": 51,
