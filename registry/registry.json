@@ -8009,13 +8009,6 @@
       "rule": "invalid_category"
     },
     {
-      "id": "eurostat_area_nuts3",
-      "status": "warn",
-      "detail": "notes.md assente",
-      "action": "documentare fonte, grano, qualità e quirk del dataset",
-      "rule": "missing_notes"
-    },
-    {
       "id": "eurostat_bd_hgnace2_r3_nuts3",
       "status": "warn",
       "detail": "notes.md assente",
@@ -8031,13 +8024,6 @@
     },
     {
       "id": "eurostat_confronto",
-      "status": "warn",
-      "detail": "notes.md assente",
-      "action": "documentare fonte, grano, qualità e quirk del dataset",
-      "rule": "missing_notes"
-    },
-    {
-      "id": "eurostat_crime_nuts3",
       "status": "warn",
       "detail": "notes.md assente",
       "action": "documentare fonte, grano, qualità e quirk del dataset",
@@ -8122,13 +8108,6 @@
     },
     {
       "id": "eurostat_gva_nuts3",
-      "status": "warn",
-      "detail": "notes.md assente",
-      "action": "documentare fonte, grano, qualità e quirk del dataset",
-      "rule": "missing_notes"
-    },
-    {
-      "id": "eurostat_hospital_beds_nuts2",
       "status": "warn",
       "detail": "notes.md assente",
       "action": "documentare fonte, grano, qualità e quirk del dataset",
