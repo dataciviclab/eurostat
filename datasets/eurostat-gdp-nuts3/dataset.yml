@@ -6,6 +6,7 @@ dataset:
   source_id: "eurostat"
   tags: [economia, pil, eurostat, benchmark, nuts3]
   category: economia
+  description: "PIL a prezzi correnti per regione NUTS3: una riga per geografia, anno e unita di misura. Fonte Eurostat NAMA_10R_3GDP."
   years: [2026]
   time_coverage:
     start_year: 2000
@@ -16,6 +17,9 @@ raw:
   sources:
     - name: "eurostat_nama_10r_3gdp"
       type: "sdmx"
+      client:
+        timeout: 120
+        retries: 2
       args:
         agency: "ESTAT"
         flow: "NAMA_10R_3GDP"
@@ -37,6 +41,12 @@ support:
     provider: sdmx
     agency: ESTAT
     id: OBS_FLAG
+  - name: geo
+    type: codelist
+    provider: sdmx
+    agency: ESTAT
+    id: GEO
+    max_age_days: 30
 
 clean:
   sql: "sql/clean.sql"
@@ -66,6 +76,13 @@ clean:
     not_null:
       - geo
       - year
+    # una riga = geo x anno x unita (freq e' costante A)
+    primary_key: [geo, year, unit]
+    ranges:
+      value: {min: 0}
+    # Eurostat ha buchi di copertura legittimi (~4,1% su value)
+    max_null_pct:
+      value: 4.5
 
 mart:
   tables:

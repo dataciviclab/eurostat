@@ -133,10 +133,11 @@ Public GCS buckets:
 
 ### Pipeline e trigger
 
-Il workflow parte solo su `datasets/**` e `compose/**`. Modifiche a `scripts/**`
-(es. `update_codelists.py`), `Makefile` o `pyproject.toml` **non** rieseguono la
-pipeline: se cambiano i dati (codelist), lancia un dispatch manuale (`datasets`
-vuoto = tutti) o aspetta lo schedule mensile. La CI copre lint/test del codice.
+Il workflow parte solo su `datasets/**` e `compose/**`. Modifiche a `scripts/**`,
+`Makefile` o `pyproject.toml` **non** rieseguono la pipeline: se cambiano i dati,
+lancia un dispatch manuale (`datasets` vuoto = tutti) o aspetta lo schedule
+mensile. Le codelist SDMX (geo inclusa) hanno `max_age_days` e si rifetchano da
+sole. La CI copre lint/test del codice.
 
 ## Data licence
 

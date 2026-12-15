@@ -49,8 +49,11 @@ support:
     agency: ESTAT
     id: INDIC_IS
   - name: geo
-    type: file
-    path: "../../codelists/geo.csv"
+    type: codelist
+    provider: sdmx
+    agency: ESTAT
+    id: GEO
+    max_age_days: 30
   - name: nace_r2
     type: file
     path: "../../codelists/nace_r2.csv"

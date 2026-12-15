@@ -28,13 +28,13 @@ Edit `dataset.yml`:
 
 - `clean.sql` joins codelists via `read_parquet('{support.xxx.path}')` —
   the toolkit materializes them from the SDMX codelist (freq, unit, flag,
-  iccs...)
-- **geo** stays a repo CSV (`codelists/geo.csv`) — the SDMX annotation set
-  (LEVEL only) does not carry `nuts_level` text / `parent_code`; it is
-  refreshed by `scripts/update_codelists.py` (geo-only)
+  iccs, geo...)
+- **geo** is a `support:` codelist too (`id: GEO`, `max_age_days: 30`).
+  The ESTAT annotations carry `LEVEL` and `IS_STANDARD_CODE`; `clean.sql`
+  derives `nuts_level` and `parent_code` from those and skips obsolete codes
+  (`IS_STANDARD_CODE = 'O'`). No repo CSV, no `update_codelists.py`.
 - If `clean.sql` needs a new codelist: add a `support:` entry with `id`
-  (SDMX codelists are materialized at run-time; no repo CSV needed unless
-  the codelist needs NUTS-style hierarchy not in the SDMX annotations)
+  (SDMX codelists are materialized at run-time; no repo CSV needed)
 - Never write codelists by hand
 
 ### 3. Analytical marts
@@ -103,16 +103,24 @@ workflow: run + GCS sync + registry + draft registry PR.
 | **Dataset name** | `eurostat_XXX_nuts3` (underscore, for GCS compat) |
 | **dataset.yml year** | `[2026]` (fictional — TSV contains all years) |
 | **Raw source** | `type: sdmx` (ESTAT profile) — no ad-hoc download scripts |
-| **Codelists** | `support:` (SDMX) or `update_codelists.py` (geo); never hand-written |
+| **Codelists** | `support:` (SDMX), geo inclusa; never hand-written |
 | **Marts** | 3 analytical tables (benchmark/sintesi/trend), EU27-scoped |
 | **Labels in mart** | Already in clean, do not repeat JOINs |
+| **Dataset notes** | `notes.md` is written in English (source, grain, quality, quirks) |
 
 ## NUTS hierarchy
 
-`codelists/geo.csv` includes full NUTS0/1/2/3 tree with `parent_code`. For
-province marts: `nuts_level = 'NUTS3'`. The geo hierarchy is a documented
-debt: the SDMX codelist annotation set carries LEVEL (0-3) but not the
-`nuts_level` text / `parent_code` — so geo stays a repo CSV.
+`support: geo` materializza la codelist ESTAT `GEO` con le annotazioni
+`LEVEL` (0=country, 1/2/3=NUTS1/2/3, `AGG`=aggregato) e `IS_STANDARD_CODE`.
+`clean.sql` costruisce una CTE `geo` che:
+
+- mappa `LEVEL` in `nuts_level` testuale (`country`, `NUTS1/2/3`);
+- deriva `parent_code` troncando l'ultimo carattere del codice NUTS;
+- lascia `NULL` per i codici obsoleti (`IS_STANDARD_CODE = 'O'`), per non
+  mescolare vintage NUTS.
+
+Per i mart provinciali: `nuts_level = 'NUTS3'`. La codelist ha
+`max_age_days: 30`: il toolkit la rifetcha quando il sidecar è vecchio.
 
 ## Tests
 

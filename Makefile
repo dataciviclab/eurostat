@@ -11,12 +11,6 @@ TOOLKIT = toolkit
 DATASETS := $(shell find datasets -name dataset.yml 2>/dev/null | sort)
 COMPOSES := $(shell find compose -name dataset.yml 2>/dev/null | sort)
 
-# --- Codelists (pre-requisito: i clean.sql fanno join con codelists/geo.csv) --
-
-.PHONY: codelists
-codelists:
-	python scripts/update_codelists.py
-
 # --- Run --------------------------------------------------------------------
 
 .PHONY: run
@@ -24,7 +18,7 @@ run:
 	$(TOOLKIT) run --batch batch.txt
 
 .PHONY: run-all
-run-all: codelists
+run-all:
 	@find datasets -name dataset.yml | sort > batch.txt; \
 	$(TOOLKIT) run --batch batch.txt
 	@$(MAKE) --no-print-directory run-compose
