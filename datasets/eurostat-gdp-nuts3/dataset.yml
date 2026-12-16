@@ -37,6 +37,12 @@ support:
     provider: sdmx
     agency: ESTAT
     id: OBS_FLAG
+  - name: geo
+    type: codelist
+    provider: sdmx
+    agency: ESTAT
+    id: GEO
+    max_age_days: 30
 
 clean:
   sql: "sql/clean.sql"

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "eurostat",
   "source_repo": "dataciviclab/eurostat",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-16",
   "gcs": {
     "clean": "year",
     "prefix": "eurostat/"
@@ -121,7 +121,7 @@
         "eurostat_area_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:52:27.445249+00:00",
+        "at": "2026-12-15T20:43:11.328171+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -239,7 +239,7 @@
         "eurostat_bd_hgnace2_r3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:52:36.768846+00:00",
+        "at": "2026-12-15T21:25:39.251570+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -367,7 +367,7 @@
         "eurostat_business_demography_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:53:35.265955+00:00",
+        "at": "2026-12-15T21:26:31.250180+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -616,7 +616,7 @@
         "eurostat_crime_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:02.905777+00:00",
+        "at": "2026-12-15T20:43:13.516449+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -723,7 +723,7 @@
         "eurostat_cultural_employment_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:13.896271+00:00",
+        "at": "2026-12-15T21:26:49.385011+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -831,7 +831,7 @@
         "eurostat_demo_balance_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:16.374917+00:00",
+        "at": "2026-12-15T21:26:51.633864+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -948,7 +948,7 @@
         "eurostat_demo_r_fagec3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:27.095602+00:00",
+        "at": "2026-12-15T21:26:59.736411+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1075,7 +1075,7 @@
         "eurostat_demo_r_magec3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:32.975162+00:00",
+        "at": "2026-12-15T21:27:08.402389+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1099,7 +1099,7 @@
         "end": 2025
       },
       "partitions": {
-        "2026": 1685556
+        "2026": 1683180
       },
       "columns": [
         {
@@ -1203,7 +1203,7 @@
         "eurostat_demo_r_pjangrp3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:54:56.470731+00:00",
+        "at": "2026-12-15T21:27:24.754646+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1330,7 +1330,7 @@
         "eurostat_early_school_leavers_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:26.195736+00:00",
+        "at": "2026-12-15T21:27:45.931037+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1458,7 +1458,7 @@
         "eurostat_emp_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:28.897548+00:00",
+        "at": "2026-12-15T21:27:47.825162+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1587,7 +1587,7 @@
         "eurostat_employment_sex_age_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:55:52.769032+00:00",
+        "at": "2026-12-15T21:28:06.512535+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1695,7 +1695,7 @@
         "eurostat_energy_poverty_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:01.020778+00:00",
+        "at": "2026-12-15T21:28:16.145921+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1813,7 +1813,7 @@
         "eurostat_fertility_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:02.434388+00:00",
+        "at": "2026-12-15T21:28:18.018902+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1920,7 +1920,7 @@
         "eurostat_gdp_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:05.690219+00:00",
+        "at": "2026-12-15T21:45:23.341213+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2037,7 +2037,7 @@
         "eurostat_gfcf_nuts2__mart_sintesi"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:16.001255+00:00",
+        "at": "2026-12-15T21:28:22.325813+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2154,7 +2154,7 @@
         "eurostat_gva_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:23.323079+00:00",
+        "at": "2026-12-15T21:28:27.947483+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2262,7 +2262,7 @@
         "eurostat_hospital_beds_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:16.870197+00:00",
+        "at": "2026-12-15T20:43:18.939062+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2370,7 +2370,7 @@
         "eurostat_income_inequality_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:19.902429+00:00",
+        "at": "2026-12-15T21:29:09.064353+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2507,7 +2507,7 @@
         "eurostat_internet_access_nace_nuts2__mart_sintesi"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:23.422617+00:00",
+        "at": "2026-12-15T21:29:14.174902+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2620,7 +2620,7 @@
         "eurostat_jvs_nace2__mart_confronto"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:26.169879+00:00",
+        "at": "2026-12-15T21:29:19.716677+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2738,7 +2738,7 @@
         "eurostat_labour_productivity_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:41.855912+00:00",
+        "at": "2026-12-15T21:29:42.192742+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2847,7 +2847,7 @@
         "eurostat_ltc_beds__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:48.796516+00:00",
+        "at": "2026-12-15T21:29:49.992940+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2994,7 +2994,7 @@
         "eurostat_migr_acq__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:57:52.724575+00:00",
+        "at": "2026-12-15T21:29:52.322965+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3142,7 +3142,7 @@
         "eurostat_migr_asylum_app__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:58:05.021108+00:00",
+        "at": "2026-12-15T21:30:04.057865+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3290,7 +3290,7 @@
         "eurostat_migr_asylum_dec__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:58:13.383921+00:00",
+        "at": "2026-12-15T21:30:17.284831+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3437,7 +3437,7 @@
         "eurostat_migr_eirtn__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:58:27.340139+00:00",
+        "at": "2026-12-15T21:30:34.738249+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3584,7 +3584,7 @@
         "eurostat_migr_emi1ctz__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:58:33.070175+00:00",
+        "at": "2026-12-15T21:30:47.385322+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3731,7 +3731,7 @@
         "eurostat_migr_imm1ctz__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:58:43.876101+00:00",
+        "at": "2026-12-15T21:30:57.007722+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3868,7 +3868,7 @@
         "eurostat_migr_pop1ctz__mart_popolazione_cittadinanza"
       ],
       "last_run": {
-        "at": "2026-12-02T00:58:54.782007+00:00",
+        "at": "2026-12-15T21:31:08.567484+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4004,7 +4004,7 @@
         "eurostat_migr_resfirst__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:59:05.156468+00:00",
+        "at": "2026-12-15T21:31:21.490082+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4140,7 +4140,7 @@
         "eurostat_migr_resvalid__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T00:59:28.656037+00:00",
+        "at": "2026-12-15T21:31:59.101939+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4256,7 +4256,7 @@
         "eurostat_nama10_gdp__mart_expenditure"
       ],
       "last_run": {
-        "at": "2026-12-02T00:59:59.033915+00:00",
+        "at": "2026-12-15T21:32:50.818550+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4501,7 +4501,7 @@
         "eurostat_nrg_chddr2_a_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:03:11.665909+00:00",
+        "at": "2026-12-15T21:36:15.020020+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4631,7 +4631,7 @@
         "eurostat_nrg_chddr2_m_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T00:56:47.074386+00:00",
+        "at": "2026-12-15T21:28:45.308639+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4738,7 +4738,7 @@
         "eurostat_physicians_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:03:19.402704+00:00",
+        "at": "2026-12-15T21:36:25.212486+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4846,7 +4846,7 @@
         "eurostat_pop_density_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:03:22.158946+00:00",
+        "at": "2026-12-15T21:36:30.196750+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4870,7 +4870,7 @@
         "end": 2025
       },
       "partitions": {
-        "2026": 5911164
+        "2026": 5892156
       },
       "columns": [
         {
@@ -4974,7 +4974,7 @@
         "eurostat_pop_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:03:28.234413+00:00",
+        "at": "2026-12-15T21:36:34.486352+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5092,7 +5092,7 @@
         "eurostat_pop_structure_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:04:47.114316+00:00",
+        "at": "2026-12-15T21:38:24.818408+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5199,7 +5199,7 @@
         "eurostat_poverty_risk_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:05:07.785854+00:00",
+        "at": "2026-12-15T21:38:55.746871+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5223,7 +5223,7 @@
         "end": 2024
       },
       "partitions": {
-        "2026": 911340
+        "2026": 931592
       },
       "columns": [
         {
@@ -5317,7 +5317,7 @@
         "eurostat_rd_expenditure_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:05:10.057187+00:00",
+        "at": "2026-12-15T21:38:59.984777+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5435,7 +5435,7 @@
         "eurostat_road_freight_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:05:22.310789+00:00",
+        "at": "2026-12-15T21:39:18.447850+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5563,7 +5563,7 @@
         "eurostat_soil_erosion_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:05:34.430315+00:00",
+        "at": "2026-12-15T21:39:35.928733+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5700,7 +5700,7 @@
         "eurostat_tertiary_education_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:05:48.661828+00:00",
+        "at": "2026-12-15T21:39:51.389742+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5828,7 +5828,7 @@
         "eurostat_tourism_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:05:52.795395+00:00",
+        "at": "2026-12-15T21:39:56.914612+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5947,7 +5947,7 @@
         "eurostat_tran_hv_frmod__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T01:06:10.433344+00:00",
+        "at": "2026-12-15T21:40:20.855572+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6065,7 +6065,7 @@
         "eurostat_tran_hv_psmod__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-02T01:06:12.371061+00:00",
+        "at": "2026-12-15T21:40:24.429998+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6183,7 +6183,7 @@
         "eurostat_tran_r_net__mart_rete_it_regioni"
       ],
       "last_run": {
-        "at": "2026-12-02T01:06:14.614682+00:00",
+        "at": "2026-12-15T21:40:28.541952+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6302,7 +6302,7 @@
         "eurostat_tran_r_vehst__mart_auto_per_1000"
       ],
       "last_run": {
-        "at": "2026-12-02T01:06:18.246946+00:00",
+        "at": "2026-12-15T21:40:35.633140+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6410,7 +6410,7 @@
         "eurostat_tran_sf_roadnu__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-02T01:06:23.067863+00:00",
+        "at": "2026-12-15T21:40:42.465623+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -7986,7 +7986,722 @@
       ]
     }
   ],
-  "checks": [],
+  "checks": [
+    {
+      "id": "eurostat_confronto",
+      "status": "warn",
+      "detail": "category 'benchmark' fuori dal vocabolario",
+      "action": "usare una delle 15 categorie del candidate-standard",
+      "rule": "invalid_category"
+    },
+    {
+      "id": "eurostat_cultural_employment_nuts2",
+      "status": "warn",
+      "detail": "category 'cultura' fuori dal vocabolario",
+      "action": "usare una delle 15 categorie del candidate-standard",
+      "rule": "invalid_category"
+    },
+    {
+      "id": "eurostat_internet_access_nace_nuts2",
+      "status": "warn",
+      "detail": "category 'digitale' fuori dal vocabolario",
+      "action": "usare una delle 15 categorie del candidate-standard",
+      "rule": "invalid_category"
+    },
+    {
+      "id": "eurostat_bd_hgnace2_r3_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_business_demography_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_confronto",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_cultural_employment_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_demo_balance_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_demo_r_fagec3_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_demo_r_magec3_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_demo_r_pjangrp3_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_early_school_leavers_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_emp_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_employment_sex_age_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_energy_poverty_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_fertility_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_gfcf_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_gva_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_income_inequality_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_internet_access_nace_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_jvs_nace2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_labour_productivity_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_ltc_beds",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_acq",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_asylum_app",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_asylum_dec",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_eirtn",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_emi1ctz",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_imm1ctz",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_pop1ctz",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_resfirst",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_migr_resvalid",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_nama10_gdp",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_namq10_gdp",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_nrg_chddr2_a_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_nrg_chddr2_m_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_physicians_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_pop_density_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_pop_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_pop_structure_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_poverty_risk_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_rd_expenditure_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_road_freight_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_soil_erosion_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tertiary_education_nuts2",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tourism_nuts3",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tran_hv_frmod",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tran_hv_psmod",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tran_r_net",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tran_r_vehst",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_tran_sf_roadnu",
+      "status": "warn",
+      "detail": "notes.md assente",
+      "action": "documentare fonte, grano, qualità e quirk del dataset",
+      "rule": "missing_notes"
+    },
+    {
+      "id": "eurostat_area_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_bd_hgnace2_r3_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_business_demography_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_crime_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_cultural_employment_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_demo_balance_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_demo_r_fagec3_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_demo_r_magec3_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_demo_r_pjangrp3_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_early_school_leavers_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_emp_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_employment_sex_age_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_energy_poverty_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_fertility_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_gdp_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_gfcf_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_gva_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_hospital_beds_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_income_inequality_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_internet_access_nace_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_jvs_nace2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_labour_productivity_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_ltc_beds",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_acq",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_asylum_app",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_asylum_dec",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_eirtn",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_emi1ctz",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_imm1ctz",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_pop1ctz",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_resfirst",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_migr_resvalid",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_nama10_gdp",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_namq10_gdp",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_nrg_chddr2_a_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_nrg_chddr2_m_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_physicians_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_pop_density_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_pop_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_pop_structure_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_poverty_risk_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_rd_expenditure_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_road_freight_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_soil_erosion_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tertiary_education_nuts2",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tourism_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tran_hv_frmod",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tran_hv_psmod",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tran_r_net",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tran_r_vehst",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_tran_sf_roadnu",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    }
+  ],
   "codelists": [
     "age",
     "agedef",

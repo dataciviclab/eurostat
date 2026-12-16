@@ -11,6 +11,26 @@
 -- NOTE: V11920 = enterprise births. Slice benchmark = indic_sb V11920 +
 -- sizeclas TOTAL + nace_r2 B-S_X_K642 (all sectors).
 
+WITH geo AS (
+    SELECT
+        code,
+        label_en,
+        CASE
+            WHEN "IS_STANDARD_CODE" = 'O' THEN NULL
+            WHEN "LEVEL" = '0' THEN 'country'
+            WHEN "LEVEL" = '1' THEN 'NUTS1'
+            WHEN "LEVEL" = '2' THEN 'NUTS2'
+            WHEN "LEVEL" = '3' THEN 'NUTS3'
+            ELSE NULL
+        END AS nuts_level,
+        CASE
+            WHEN "IS_STANDARD_CODE" = 'O' THEN NULL
+            WHEN "LEVEL" IN ('1', '2', '3') THEN LEFT(code, LENGTH(code) - 1)
+            ELSE NULL
+        END AS parent_code
+    FROM read_parquet('{support.geo.path}')
+)
+
 SELECT
     r.freq,
     r.indic_sb,
@@ -39,6 +59,6 @@ LEFT JOIN read_parquet('{support.freq.path}') f ON r.freq = f.code
 LEFT JOIN read_parquet('{support.indic_sb.path}') i ON r.indic_sb = i.code
 LEFT JOIN read_parquet('{support.sizeclas.path}') sc ON r.sizeclas = sc.code
 LEFT JOIN read_parquet('{support.nace_r2.path}') n ON r.nace_r2 = n.code
-LEFT JOIN read_csv('codelists/geo.csv', auto_detect=true, delim=',', header=true) g ON r.geo = g.code
-LEFT JOIN read_csv('codelists/geo.csv', auto_detect=true, delim=',', header=true) gp ON g.parent_code = gp.code
+LEFT JOIN geo g ON r.geo = g.code
+LEFT JOIN geo gp ON g.parent_code = gp.code
 LEFT JOIN read_parquet('{support.flag.path}') fl ON r.flag = fl.code
