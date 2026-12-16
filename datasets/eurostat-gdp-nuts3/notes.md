@@ -25,7 +25,8 @@ hierarchy (`nuts_level`, `parent_code`, `country`).
 ## Grain and key
 
 One row = **geography × year × unit**.
-`primary_key = [geo, year, unit]` — 308,950 distinct keys, 0 duplicates.
+Key (verified on the data, not yet declared in `clean.validate`):
+`[geo, year, unit]` — 308,950 distinct keys, 0 duplicates.
 
 `freq` is constant (`A`) and is not part of the key.
 
@@ -33,12 +34,12 @@ One row = **geography × year × unit**.
 
 - Nulls on the key: 0.
 - `value` nulls: 12,628 (4.1%) — **legitimate Eurostat coverage gaps**
-  (mostly per-capita units and recent years). Therefore:
-  `max_null_pct: {value: 4.5}` and `value` is **not** in `not_null`.
+  (mostly per-capita units and recent years). Therefore `value` is **not** in
+  `not_null`.
 - `flag` nulls: 285,879 (92.5%) — expected, the flag is present only when needed.
 - `nuts_level`/`country` nulls: 175 (EU/EA/… aggregates).
 - `nuts_parent_code` nulls: 6,025.
-- `value` min 0, max 81,447,664; `ranges: {value: {min: 0}}`.
+- `value` min 0, max 81,447,664.
 
 ## Codelists and GEO hierarchy
 
@@ -74,5 +75,6 @@ One row = **geography × year × unit**.
 
 ## Waivers
 
-`value` is not `not_null` by documented choice; the key is declared and
-verified.
+`value` is not `not_null` by documented choice; the key is verified on the
+data (0 duplicates, 0 nulls), but it is not yet declared in
+`clean.validate.primary_key` (model-standard follow-up).

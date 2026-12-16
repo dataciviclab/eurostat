@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "eurostat",
   "source_repo": "dataciviclab/eurostat",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "gcs": {
     "clean": "year",
     "prefix": "eurostat/"
@@ -8437,6 +8437,13 @@
     },
     {
       "id": "eurostat_fertility_nuts3",
+      "status": "warn",
+      "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
+      "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",
+      "rule": "missing_primary_key"
+    },
+    {
+      "id": "eurostat_gdp_nuts3",
       "status": "warn",
       "detail": "clean.validate.primary_key assente: nessun controllo duplicati",
       "action": "dichiarare la chiave naturale o motivare la deroga in notes.md",

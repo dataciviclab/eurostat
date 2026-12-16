@@ -22,7 +22,8 @@
 ## Grain and key
 
 One row = **year × geo × ICCS category × unit**.
-`primary_key = [year, geo, iccs, unit]` — 0 duplicates, 0 nulls on the key.
+Key (verified on the data, not yet declared in `clean.validate`):
+`[year, geo, iccs, unit]` — 0 duplicates, 0 nulls on the key.
 
 ## Quality (run 2026-12-15)
 
@@ -58,4 +59,6 @@ KPI.
 
 ## Waivers
 
-`value` is nullable by documented choice; the key is declared and verified.
+`value` is nullable by documented choice; the key is verified on the data
+(0 duplicates, 0 nulls), but it is not yet declared in
+`clean.validate.primary_key` (model-standard follow-up).
