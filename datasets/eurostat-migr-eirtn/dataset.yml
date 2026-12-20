@@ -116,6 +116,7 @@ clean:
       - geo
       - year
       - citizen
+    primary_key: [year, geo, citizen, c_dest, age, sex, unit]
 
 mart:
   tables:

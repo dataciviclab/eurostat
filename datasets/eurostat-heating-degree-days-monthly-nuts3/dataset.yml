@@ -92,6 +92,7 @@ clean:
       - geo
       - year
       - month
+    primary_key: [year, month, geo, unit, indic_nrg]
 
 mart:
   tables:

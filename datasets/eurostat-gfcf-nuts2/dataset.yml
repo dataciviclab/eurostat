@@ -76,6 +76,7 @@ clean:
     not_null:
       - geo
       - year
+    primary_key: [year, geo, sector, currency, nace_r2]
 
 mart:
   tables:
@@ -104,5 +105,5 @@ registry:
   dataflow: "NAMA_10R_2GFCF"
   theme: "Economy / Investment"
   nuts_level: 2
-  dimensions: ["freq", "unit", "geo"]
+  dimensions: ["freq", "sector", "currency", "nace_r2", "geo"]
   description: "Gross fixed capital formation by NUTS 2 region"

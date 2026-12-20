@@ -5,7 +5,7 @@ dataset:
   name: "eurostat_confronto"
   source_id: "dataciviclab_composite"
   tags: [eurostat, confronto, regioni, compose, benchmark]
-  category: benchmark
+  category: economia
   description: >
     Superficie di confronto Eurostat sul grain regionale: un indicatore per
     riga, tutti i livelli NUTS della fonte, benchmark gia' calcolato dalla fonte

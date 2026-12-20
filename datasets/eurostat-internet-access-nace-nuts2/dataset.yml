@@ -5,7 +5,7 @@ dataset:
   name: "eurostat_internet_access_nace_nuts2"
   source_id: "eurostat"
   tags: [digitale, internet, imprese, eurostat, benchmark, nuts2]
-  category: digitale
+  category: economia
   description: "Enterprise internet access (share of persons employed with access) by NACE activity and NUTS 2 region"
   years: [2026]
   time_coverage:
@@ -92,6 +92,7 @@ clean:
     not_null:
       - geo
       - year
+    primary_key: [year, geo, size_emp, indic_is, unit, nace_r2]
 
 mart:
   tables:

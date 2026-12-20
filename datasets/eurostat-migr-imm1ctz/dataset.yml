@@ -123,6 +123,7 @@ clean:
       - year
       - citizen
       - agedef
+    primary_key: [year, geo, citizen, agedef, age, unit, sex]
 
 mart:
   tables:

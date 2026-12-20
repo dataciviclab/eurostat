@@ -92,6 +92,7 @@ clean:
       - year
       - citizen
       - reason
+    primary_key: [year, geo, duration, reason, unit, citizen]
 
 mart:
   tables:
