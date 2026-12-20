@@ -121,7 +121,7 @@
         "eurostat_area_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:34:30.505014+00:00",
+        "at": "2026-12-20T16:34:28.293189+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -239,7 +239,7 @@
         "eurostat_bd_hgnace2_r3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:34:36.195504+00:00",
+        "at": "2026-12-20T16:34:32.233694+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -367,7 +367,7 @@
         "eurostat_business_demography_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:35:35.418562+00:00",
+        "at": "2026-12-20T16:35:13.547367+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -498,7 +498,7 @@
         "eurostat_confronto__mart_confronto_geo"
       ],
       "last_run": {
-        "at": "2026-12-02T01:06:30.825773+00:00",
+        "at": "2026-12-20T16:34:14.384183+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -616,7 +616,7 @@
         "eurostat_crime_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:36:03.136631+00:00",
+        "at": "2026-12-20T16:35:33.785277+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -723,7 +723,7 @@
         "eurostat_cultural_employment_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:36:11.272729+00:00",
+        "at": "2026-12-20T16:35:39.612736+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -831,7 +831,7 @@
         "eurostat_demo_balance_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:36:14.403553+00:00",
+        "at": "2026-12-20T16:35:41.294364+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -948,7 +948,7 @@
         "eurostat_demo_r_fagec3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:36:24.163188+00:00",
+        "at": "2026-12-20T16:35:48.369091+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1075,7 +1075,7 @@
         "eurostat_demo_r_magec3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:36:30.654039+00:00",
+        "at": "2026-12-20T16:35:53.211600+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1203,7 +1203,7 @@
         "eurostat_demo_r_pjangrp3_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:37:25.695745+00:00",
+        "at": "2026-12-20T16:36:10.454938+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1330,7 +1330,7 @@
         "eurostat_early_school_leavers_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:38:47.227156+00:00",
+        "at": "2026-12-20T16:36:30.713044+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1458,7 +1458,7 @@
         "eurostat_emp_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:38:50.199163+00:00",
+        "at": "2026-12-20T16:36:32.838711+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1587,7 +1587,7 @@
         "eurostat_employment_sex_age_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:39:15.572765+00:00",
+        "at": "2026-12-20T16:36:51.280958+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1695,7 +1695,7 @@
         "eurostat_energy_poverty_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:39:37.729761+00:00",
+        "at": "2026-12-20T16:36:57.973244+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1813,7 +1813,7 @@
         "eurostat_fertility_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:39:39.267961+00:00",
+        "at": "2026-12-20T16:36:59.000251+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1920,7 +1920,7 @@
         "eurostat_gdp_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:39:42.847118+00:00",
+        "at": "2026-12-20T16:37:01.283500+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2037,7 +2037,7 @@
         "eurostat_gfcf_nuts2__mart_sintesi"
       ],
       "last_run": {
-        "at": "2026-12-16T15:39:59.193706+00:00",
+        "at": "2026-12-20T16:37:06.272049+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2154,7 +2154,7 @@
         "eurostat_gva_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:40:05.812809+00:00",
+        "at": "2026-12-20T16:37:10.820454+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2262,7 +2262,7 @@
         "eurostat_hospital_beds_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:01.128227+00:00",
+        "at": "2026-12-20T16:37:51.619191+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2370,7 +2370,7 @@
         "eurostat_income_inequality_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:03.562291+00:00",
+        "at": "2026-12-20T16:37:53.189668+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2507,7 +2507,7 @@
         "eurostat_internet_access_nace_nuts2__mart_sintesi"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:06.852050+00:00",
+        "at": "2026-12-20T16:37:55.191959+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2620,7 +2620,7 @@
         "eurostat_jvs_nace2__mart_confronto"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:09.352258+00:00",
+        "at": "2026-12-20T16:37:56.923925+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2738,7 +2738,7 @@
         "eurostat_labour_productivity_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:27.367401+00:00",
+        "at": "2026-12-20T16:38:08.270121+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2847,7 +2847,7 @@
         "eurostat_ltc_beds__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:32.055335+00:00",
+        "at": "2026-12-20T16:38:11.045246+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -2994,7 +2994,7 @@
         "eurostat_migr_acq__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:37.748619+00:00",
+        "at": "2026-12-20T16:38:13.648090+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3142,7 +3142,7 @@
         "eurostat_migr_asylum_app__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:42:47.249879+00:00",
+        "at": "2026-12-20T16:38:18.753701+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3290,7 +3290,7 @@
         "eurostat_migr_asylum_dec__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:43:03.876613+00:00",
+        "at": "2026-12-20T16:38:24.588025+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3437,7 +3437,7 @@
         "eurostat_migr_eirtn__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:43:25.017282+00:00",
+        "at": "2026-12-20T16:38:34.352634+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3584,7 +3584,7 @@
         "eurostat_migr_emi1ctz__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:43:36.142429+00:00",
+        "at": "2026-12-20T16:38:40.452215+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3731,7 +3731,7 @@
         "eurostat_migr_imm1ctz__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:43:42.005993+00:00",
+        "at": "2026-12-20T16:38:44.794452+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -3868,7 +3868,7 @@
         "eurostat_migr_pop1ctz__mart_popolazione_cittadinanza"
       ],
       "last_run": {
-        "at": "2026-12-16T15:43:48.359934+00:00",
+        "at": "2026-12-20T16:38:49.293704+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4004,7 +4004,7 @@
         "eurostat_migr_resfirst__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:43:58.738331+00:00",
+        "at": "2026-12-20T16:38:54.437491+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4140,7 +4140,7 @@
         "eurostat_migr_resvalid__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-16T15:44:24.479208+00:00",
+        "at": "2026-12-20T16:39:13.143587+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4164,7 +4164,7 @@
         "end": 2025
       },
       "partitions": {
-        "2026": 1808358
+        "2026": 1807440
       },
       "columns": [
         {
@@ -4256,7 +4256,7 @@
         "eurostat_nama10_gdp__mart_expenditure"
       ],
       "last_run": {
-        "at": "2026-12-16T15:44:57.100600+00:00",
+        "at": "2026-12-20T16:39:37.383917+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4383,7 +4383,7 @@
         "eurostat_namq10_gdp__mart_quarterly"
       ],
       "last_run": {
-        "at": "2026-12-16T15:45:21.403280+00:00",
+        "at": "2026-12-20T16:39:55.086134+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4501,7 +4501,7 @@
         "eurostat_nrg_chddr2_a_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:54:17.559501+00:00",
+        "at": "2026-12-20T16:41:59.614185+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4631,7 +4631,7 @@
         "eurostat_nrg_chddr2_m_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:41:29.033941+00:00",
+        "at": "2026-12-20T16:37:28.455528+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4738,7 +4738,7 @@
         "eurostat_physicians_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:54:30.659154+00:00",
+        "at": "2026-12-20T16:42:03.169984+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4846,7 +4846,7 @@
         "eurostat_pop_density_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:54:33.043544+00:00",
+        "at": "2026-12-20T16:42:04.647183+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -4974,7 +4974,7 @@
         "eurostat_pop_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:54:36.507668+00:00",
+        "at": "2026-12-20T16:42:06.765488+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5092,7 +5092,7 @@
         "eurostat_pop_structure_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:55:57.914225+00:00",
+        "at": "2026-12-20T16:43:08.884182+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5199,7 +5199,7 @@
         "eurostat_poverty_risk_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:57:11.299715+00:00",
+        "at": "2026-12-20T16:43:24.803504+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5317,7 +5317,7 @@
         "eurostat_rd_expenditure_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:57:13.871215+00:00",
+        "at": "2026-12-20T16:43:26.399187+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5435,7 +5435,7 @@
         "eurostat_road_freight_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:57:26.978837+00:00",
+        "at": "2026-12-20T16:43:35.718868+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5563,7 +5563,7 @@
         "eurostat_soil_erosion_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:57:59.218217+00:00",
+        "at": "2026-12-20T16:43:44.897696+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5700,7 +5700,7 @@
         "eurostat_tertiary_education_nuts2__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:58:12.725003+00:00",
+        "at": "2026-12-20T16:43:54.263220+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5828,7 +5828,7 @@
         "eurostat_tourism_nuts3__mart_trend"
       ],
       "last_run": {
-        "at": "2026-12-16T15:58:19.474843+00:00",
+        "at": "2026-12-20T16:43:56.989321+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -5947,7 +5947,7 @@
         "eurostat_tran_hv_frmod__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-15T21:40:20.855572+00:00",
+        "at": "2026-12-20T16:44:09.733962+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6065,7 +6065,7 @@
         "eurostat_tran_hv_psmod__mart_benchmark_it"
       ],
       "last_run": {
-        "at": "2026-12-15T21:40:24.429998+00:00",
+        "at": "2026-12-20T16:44:11.059199+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -6183,7 +6183,7 @@
         "eurostat_tran_r_net__mart_rete_it_regioni"
       ],
       "last_run": {
-        "at": "2026-12-15T21:40:28.541952+00:00",
+        "at": "2026-12-20T16:44:12.423095+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
