@@ -5,7 +5,7 @@ dataset:
   name: "eurostat_cultural_employment_nuts2"
   source_id: "eurostat"
   tags: [cultura, occupazione, eurostat, benchmark, nuts2]
-  category: cultura
+  category: welfare-lavoro
   years: [2026]
   time_coverage:
     start_year: 2014
@@ -73,6 +73,7 @@ clean:
     not_null:
       - geo
       - year
+    primary_key: [year, geo, unit]
 
 mart:
   tables:

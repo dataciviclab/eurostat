@@ -21,7 +21,7 @@
 ## Grain and key
 
 One row = **year × geo × unit**.
-Key (verified on the data, not yet declared in `clean.validate`):
+Key declared in `clean.validate.primary_key` (verified on the data):
 `[year, geo, unit]` — 0 duplicates, 0 nulls on the key.
 
 ## Quality (run 2026-12-15)
@@ -52,6 +52,5 @@ Key (verified on the data, not yet declared in `clean.validate`):
 
 ## Waivers
 
-`value` is nullable by documented choice; the key is verified on the data
-(0 duplicates, 0 nulls), but it is not yet declared in
-`clean.validate.primary_key` (model-standard follow-up).
+`value` is nullable by documented choice; the key is declared in
+`clean.validate.primary_key` and verified on the data (0 duplicates, 0 nulls).

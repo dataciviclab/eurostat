@@ -81,6 +81,7 @@ clean:
       - geo
       - year
       - iccs
+    primary_key: [year, geo, iccs, unit]
 
 mart:
   tables:

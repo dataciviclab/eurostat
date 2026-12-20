@@ -88,6 +88,7 @@ clean:
     not_null:
       - geo
       - year
+    primary_key: [year, geo, nace_r2, unit]
 
 mart:
   tables:

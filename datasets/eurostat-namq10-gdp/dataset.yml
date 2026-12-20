@@ -80,6 +80,7 @@ clean:
     not_null:
       - geo
       - year
+    primary_key: [year, quarter, geo, unit, s_adj, na_item]
 
 mart:
   tables:
