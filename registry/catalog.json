@@ -1,6 +1,6 @@
 {
   "source_id": "eurostat",
-  "generated_at": "2026-12-14T21:18:36+00:00",
+  "generated_at": "2026-12-21T12:05:36+00:00",
   "report_version": 1,
   "timing": {},
   "identity": {
@@ -11,22 +11,22 @@
     "observation_mode": "catalog-watch",
     "verdict": "go",
     "note": "Catalogo SDMX Eurostat (dataflow ESTAT). Toolkit scarica i data con format=TSV.",
-    "last_probed": "2026-12-14"
+    "last_probed": "2026-12-21"
   },
   "health": {
     "radar_status": "GREEN",
     "http_code": "200",
     "note": null,
     "ssl_fallback": false,
-    "streak": 15
+    "streak": 16
   },
   "inventory": {
-    "total_items": 8201,
-    "active_items": 8201,
+    "total_items": 8315,
+    "active_items": 8315,
     "stale_items": 0,
     "method": "dataflow_count",
-    "captured_at": "2026-12-14T21:18:12+00:00",
-    "checked_at": "2026-12-14T21:18:12+00:00",
+    "captured_at": "2026-12-21T12:05:13+00:00",
+    "checked_at": "2026-12-21T12:05:13+00:00",
     "freshness_basis": "run_time",
     "baseline_value": null,
     "baseline_date": null,
@@ -34,27 +34,27 @@
     "delta_reason": "no_baseline",
     "delta_pct": null,
     "formats": {
-      "SDMX": 8201
+      "SDMX": 8315
     }
   },
   "source_check": {
-    "last_run": "2026-12-14T21:18:36Z",
-    "groups_total": 6653,
-    "groups_checked": 6653,
-    "groups_probed": 6653,
-    "groups_reachable": 6653,
+    "last_run": "2026-12-21T12:05:36Z",
+    "groups_total": 6756,
+    "groups_checked": 6756,
+    "groups_probed": 6756,
+    "groups_reachable": 6756,
     "groups_unreachable": 0,
     "groups_not_checked": 0,
     "groups_blocked": 0,
     "groups_skipped": 0,
-    "groups_validatable": 6653,
+    "groups_validatable": 6756,
     "coverage_probed_pct": 100.0,
     "coverage_validatable_pct": 100.0,
     "coverage_status": "full",
     "coverage_anomaly": null,
     "coverage_pct": 100.0,
-    "total_scored": 6653,
-    "reachable": 6653,
+    "total_scored": 6756,
+    "reachable": 6756,
     "csv_count": 0,
     "with_csv_schema": 0,
     "avg_readiness": null,
@@ -101,13 +101,13 @@
     "blocked_items": 0,
     "validation_skipped": 0,
     "catalog_only": false,
-    "probeable_items": 6653,
+    "probeable_items": 6756,
     "reachability_pct": 100.0,
     "formato_aperto": {
       "score": 5.0,
       "perc_aperto": 0.0,
       "perc_reachable": 100.0,
-      "total": 6653,
+      "total": 6756,
       "fonte": "source_check"
     }
   },
